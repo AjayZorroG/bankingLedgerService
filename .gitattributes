@@ -1,0 +1,3 @@
+*.sh text eol=lf
+scripts/*.sh text eol=lf
+scripts/wait-for-it.sh text eol=lf executable
